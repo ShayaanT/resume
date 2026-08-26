@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | Name | Shayaan Tanvir |
-| Student Number | [Student Number] |
+| Student Number | 251344900 |
 | Program | Bachelor of Engineering Science, Software Engineering |
 | Institution | University of Western Ontario |
 | Company | Manulife Financial Corporation |
