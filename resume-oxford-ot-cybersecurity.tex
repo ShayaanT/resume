@@ -1,0 +1,204 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+\usepackage[colorlinks=true, urlcolor=blue]{hyperref}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small#2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Shayaan Tanvir} \\ \vspace{1pt}
+     \href{mailto:Shayaantanvir@gmail.com}{\underline{Shayaantanvir@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/shayaan-tanvir/}{\underline{LinkedIn}} $|$
+    \href{https://github.com/ShayaanT}{\underline{GitHub}}
+\end{center}
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Western Ontario}{London, ON}
+      {Bachelor of Engineering Science, Software Engineering}{Expected Graduation: May 2028}
+  \resumeSubHeadingListEnd
+{\:\:\:\:\:Relevant Coursework: Networking and Security, Web Technologies, Operating Systems, Microprocessors}\\
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Vulnerability Management:} Snyk Code/SCA, GitGuardian, Nmap, Metasploit, CVE/CWE/CVSS Triage, Incident Response \\
+     \textbf{Risk \& Compliance:} NIST CSF, CIS Controls, MITRE ATT\&CK, Risk Registers, Controls Evidence, Audit Documentation \\
+     \textbf{Security Ops \& Networking:} SIEM (Elastic, Wazuh, Splunk), IDS/IPS, Endpoint Security, VLANs, ACLs, DNS/DHCP \\
+     \textbf{Platforms \& Automation:} Python, Bash, SQL, REST APIs, Jira, Azure DevOps, Git, Wireshark, Kali Linux, VirtualBox, AWS \\
+    }}
+ \end{itemize}
+
+%-----------CERTIFICATIONS-------
+\section{Certifications}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {CompTIA Security+}{Feb 2026}
+    {Attacks, Vulnerabilities, Network and System Security, Risk Management, Cryptography}{}
+\resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+        {\textbf{Incoming @ TD} \normalfont$|$ Security Tooling, SIEM/SOAR, Automation \& Integration, Python}
+        {Sept 2026 -- Dec 2026}
+        {Security Engineer Intern}
+        {Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Testing and implementing \textbf{cyber security solutions} to defend, identify, and secure enterprise systems within the organization's \textbf{risk appetite}}
+        \resumeItem{Building \textbf{automation and integration solutions} between security tools to streamline \textbf{detection}, \textbf{response}, and \textbf{reporting} workflows}
+        \resumeItem{Advising on \textbf{security tooling} capabilities and aligning deployments with \textbf{security standards} and \textbf{compliance} requirements}
+      \resumeItemListEnd
+
+ \resumeSubheading
+        {Manulife \normalfont$|$ Snyk, GitGuardian, .NET, Java, PHP, Playwright, TypeScript}
+        {May 2026 -- Aug 2026}
+        {Software Engineer Intern}
+        {Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Triaged \textbf{3,800+ vulnerabilities} in a legacy \textbf{.NET/Java/PHP} estate using \textbf{vulnerability scanning} and \textbf{secret detection} (\textbf{Snyk Code}, \textbf{Snyk SCA}, \textbf{GitGuardian}), maintaining a tracked \textbf{register} spanning \textbf{SQL injection}, \textbf{XSS}, \textbf{SSRF}, \textbf{path traversal}, \textbf{XXE}, \textbf{insecure cryptography}, and \textbf{hardcoded credentials}}
+        \resumeItem{Wrote per-alert \textbf{remediation plans} covering \textbf{CWE classification}, \textbf{CVSS severity}, \textbf{exploitability}, and \textbf{business risk}, escalating true positives and coordinating \textbf{risk treatment} with owning teams}
+        \resumeItem{Recommended permanent controls (parameterization, allow-listing, \textbf{AES-GCM + PBKDF2}, \textbf{secret-vault migration}, cookie hardening) or documented \textbf{compensating mitigations} where upgrades blocked remediation, implementing a subset directly}
+        \resumeItem{Ported a \textbf{100+ test} regression suite to \textbf{Playwright + TypeScript}, \textbf{automating} verification and cutting runtime \textbf{$\sim$70\%}}
+      \resumeItemListEnd
+
+    
+    \resumeSubheading
+        {Skyjack \normalfont$|$ C\#, ASP.NET, SQL Server, Azure DevOps, Onion Architecture}
+        {May 2025 -- Aug 2025}
+        {Software Developer Co-op II}
+        {Guelph, ON}
+      \resumeItemListStart
+        \resumeItem{Built an \textbf{ASP.NET web application} and \textbf{.NET console service} delivering stage-specific alerts for \textbf{50+ industrial machines} across the manufacturing floor, increasing alert delivery reliability by \textbf{35\%}}
+        \resumeItem{Implemented \textbf{CI/CD pipelines in Azure DevOps}, automating \textbf{50\%} of manual alert checks and ensuring accurate real-time delivery to \textbf{plant technology teams}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Skyjack \normalfont$|$ C\#, SQL Server, Azure DevOps, .NET WPF}{May 2024 -- Aug 2024}
+      {Software Developer Co-op I}{Guelph, ON}
+      \resumeItemListStart
+        \resumeItem{Developed a \textbf{monitoring application} in \textbf{C\#/.NET} surfacing real-time alerts from \textbf{50+ shop floor machines}, improving \textbf{operational monitoring} efficiency by \textbf{30\%}}
+        \resumeItem{Engineered a \textbf{SQL Server} backend to map and analyze machine-to-stage \textbf{telemetry}, tuning alert logic to cut \textbf{false-positive alerts} by \textbf{40\%}}
+      \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+
+     \resumeProjectHeading
+      {\textbf{Malware Homelab} $|$ VirtualBox, Kali Linux, Nmap, Metasploit}{Sept 2025 - Oct 2025}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{segmented, isolated lab network} in \textbf{VirtualBox} with \textbf{Kali Linux} to safely simulate \textbf{network reconnaissance} and \textbf{reverse TCP exploitation}}
+        \resumeItem{Ran \textbf{Nmap} and \textbf{Metasploit} \textbf{vulnerability scans}, documenting findings to practice the \textbf{scan-to-remediation} workflow end to end}
+      \resumeItemListEnd
+
+ \resumeProjectHeading
+         {\textbf{\href{https://zelnagar.github.io/HackWestern12/}{\underline{NutriScan} }(Sunlife - Best Health Hack)}
+         \href{https://github.com/ShayaanT/HackWestern12}{\underline{GitHub}} $|$ React, TypeScript, Gemini 2.5 Flash API}{Nov 2025}
+         \resumeItemListStart
+            \resumeItem{Built and \textbf{deployed} an award-winning AI platform using \textbf{facial biometrics} to detect nutritional deficiencies}
+         \resumeItemListEnd
+   
+    \resumeSubHeadingListEnd
+
+
+
+\end{document}
